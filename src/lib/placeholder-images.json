@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bg-1",
+      "description": "Pouring boba into a glass of bubble tea",
+      "imageUrl": "https://images.unsplash.com/photo-1745883949374-baeba0ed57c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxidWJibGUlMjB0ZWF8ZW58MHx8fHwxNzY1NDU3MTQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bubble tea"
+    },
+    {
+      "id": "menu-item-1",
+      "description": "Wagyu beef dumplings",
+      "imageUrl": "https://images.unsplash.com/photo-1594225538408-17c56b2ed3c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkdW1wbGluZ3MlMjBmb29kfGVufDB8fHx8MTc2NTM5NjY1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dumplings food"
+    },
+    {
+      "id": "menu-item-2",
+      "description": "Lobster bisque soup",
+      "imageUrl": "https://images.unsplash.com/photo-1620378166685-31d1c53e653a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb3VwJTIwZm9vZHxlbnwwfHx8fDE3NjUzOTk2NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soup food"
+    },
+    {
+      "id": "menu-item-3",
+      "description": "Truffle risotto",
+      "imageUrl": "https://images.unsplash.com/photo-1623962470629-ead26532ef44?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cmlzb3R0byUyMGZvb2R8ZW58MHx8fHwxNzY1NDU3MTQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "risotto food"
+    },
+    {
+      "id": "menu-item-4",
+      "description": "Crispy fried chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1586793783658-261cddf883ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmcmllZCUyMGNoaWNrZW58ZW58MHx8fHwxNzY1NDU3MTQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fried chicken"
+    },
+    {
+      "id": "chef-portrait",
+      "description": "Portrait of a chef",
+      "imageUrl": "https://images.unsplash.com/photo-1669873438327-5a98df548c0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2hlZiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NTQ1NzE0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chef portrait"
+    },
+    {
+      "id": "experience-image",
+      "description": "Interior of a high-end restaurant",
+      "imageUrl": "https://images.unsplash.com/photo-1538333581680-29dd4752ddf2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY1MzkwMjUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "restaurant interior"
+    },
+    {
+      "id": "michelin-logo",
+      "description": "Michelin logo",
+      "imageUrl": "https://images.unsplash.com/photo-1634729020084-106e70838c97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsb2dvJTIwdHlwb2dyYXBoeXxlbnwwfHx8fDE3NjU0NTcxNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logo typography"
+    },
+    {
+      "id": "food-wine-logo",
+      "description": "Food & Wine magazine logo",
+      "imageUrl": "https://images.unsplash.com/photo-1506079782370-e0a067a44a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxsb2dvJTIwdHlwb2dyYXBoeXxlbnwwfHx8fDE3NjU0NTcxNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logo typography"
+    },
+    {
+      "id": "gastronome-logo",
+      "description": "The Gastronome logo",
+      "imageUrl": "https://images.unsplash.com/photo-1566393262376-089eed09000b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsb2dvJTIwdHlwb2dyYXBoeXxlbnwwfHx8fDE3NjU0NTcxNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "logo typography"
+    }
+  ]
 }
