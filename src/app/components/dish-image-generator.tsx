@@ -8,6 +8,7 @@ import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { LoaderCircle, Wand2 } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
+import { useUnmountEffect } from 'framer-motion';
 
 const initialState = { message: null, imageUrl: null, error: false };
 
@@ -25,7 +26,7 @@ export default function DishImageGenerator() {
       });
     }
     if (!state.error && state.imageUrl) {
-        formRef.current?.reset();
+      formRef.current?.reset();
     }
   }, [state, toast]);
 
@@ -33,8 +34,8 @@ export default function DishImageGenerator() {
     <Card className="max-w-2xl mx-auto bg-background/50">
       <CardHeader>
         <CardTitle className="font-headline text-3xl flex items-center gap-3">
-            <Wand2 className="text-primary"/>
-            Culinary Canvas
+          <Wand2 className="text-primary" />
+          Culinary Canvas
         </CardTitle>
         <CardDescription>
           Have a dish in mind? Use our AI to create a Michelin-star quality image of it.
@@ -43,10 +44,10 @@ export default function DishImageGenerator() {
       <form ref={formRef} action={formAction}>
         <CardContent>
           <div className="flex w-full items-center space-x-2">
-            <Input 
-              name="dishName" 
-              placeholder="e.g., Spicy Tuna Crispy Rice" 
-              required 
+            <Input
+              name="dishName"
+              placeholder="e.g., Spicy Tuna Crispy Rice"
+              required
               className="text-base"
             />
             <Button type="submit" disabled={isPending} className="w-40">
@@ -57,22 +58,22 @@ export default function DishImageGenerator() {
       </form>
       {(isPending || state.imageUrl) && (
         <CardFooter>
-            <div className="w-full aspect-square relative mt-4 rounded-lg overflow-hidden border-4 border-primary/20 bg-muted/50 animate-pulse">
-              {state.imageUrl && (
-                <Image
-                    src={state.imageUrl}
-                    alt={state.message || 'Generated dish'}
-                    fill
-                    className="object-cover"
-                    key={state.imageUrl}
-                />
-              )}
-               {isPending && (
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <LoaderCircle className="w-12 h-12 text-primary animate-spin" />
-                  </div>
-                )}
-            </div>
+          <div className="w-full aspect-square relative mt-4 rounded-lg overflow-hidden border-4 border-primary/20 bg-muted/50 animate-pulse">
+            {state.imageUrl && (
+              <Image
+                src={state.imageUrl}
+                alt={state.message || 'Generated dish'}
+                fill
+                className="object-cover"
+                key={state.imageUrl}
+              />
+            )}
+            {isPending && (
+              <div className="absolute inset-0 flex items-center justify-center">
+                <LoaderCircle className="w-12 h-12 text-primary animate-spin" />
+              </div>
+            )}
+          </div>
         </CardFooter>
       )}
     </Card>
